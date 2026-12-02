@@ -62,7 +62,7 @@ services:
 
   # ─── MinIO (S3-compatible object store) ────────────────────
   minio:
-    image: minio/minio:latest
+    image: docker.io/pgsty/silo:latest
     hostname: minio
     networks: [demo-net]
     ports:
@@ -84,7 +84,7 @@ services:
 
   # ─── MinIO bucket initialisation ───────────────────────────
   minio-init:
-    image: minio/mc:latest
+    image: docker.io/pgsty/silo:latest
     networks: [demo-net]
     depends_on:
       minio:
